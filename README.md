@@ -6,7 +6,7 @@
 
 What can we learn from uneven pairwise preferences when some recorded outcomes are ambiguous, comparisons are sparse, and several items are tested at once? The methodological difficulty is that cleaning rules can change the comparison graph and therefore the apparent winners.
 
-Read [On Informational Conservatism](ON_INFORMATIONAL_CONSERVATISM.md) for the research note and its limitations. The original manuscript is a statistical case study: its Bradley–Terry fit used maximum likelihood, **not a Bayesian posterior**.
+The [original manuscript (PDF, 16 pages)](On_Informational_Conservatism.pdf) is available alongside [the research note](ON_INFORMATIONAL_CONSERVATISM.md). The manuscript is a personal statistical case study: its Bradley–Terry fit used maximum likelihood, **not a Bayesian posterior**. It contains project-specific identifiers and acknowledgements, and is not an official institutional publication or a release of the underlying data.
 
 ## Run the synthetic illustration
 
