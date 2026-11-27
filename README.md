@@ -8,6 +8,10 @@ This repository contains three Jupyter notebooks. This page provides navigation 
 | TTZ | [TTZ.ipynb](TTZ.ipynb) |
 | TTZ3 | [TTZ3 (3) (3).ipynb](TTZ3%20%283%29%20%283%29.ipynb) |
 
+## Research note: unbalanced pairwise voting
+
+[On Informational Conservatism](ON_INFORMATIONAL_CONSERVATISM.md) is a personal research note about defensible handling of inconsistent pairwise votes, exact itemwise tests with multiplicity control, and a Bradley–Terry ranking fitted by maximum likelihood. The original manuscript uses a Bayesian subtitle, but this fitted analysis does **not** estimate a Bayesian posterior. The note explains assumptions, limitations and publication status without reproducing project identifiers or source data.
+
 ## Status and scope
 
 Source-data permissions, embedded outputs and publication status still require review. The repository name does not establish institutional approval, data ownership or permission for reuse. This repository is not presented as an official institutional release.
